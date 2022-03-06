@@ -63,5 +63,5 @@ The Application should:
 1. There is only 4 unit of length to pick from
 2. No Graphic user interface
 3. A short hand way of writing out the units
-4. Added converters for things other than length
+4. Can measure things other than length
 5. Application is offline so people can't access from internet.
