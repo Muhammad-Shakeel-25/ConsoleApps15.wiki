@@ -85,5 +85,5 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 1. Can upload c# and asp .net files on web server to make it online
 2. Small icon can be added for user easiness 
 3. Exception handling can be added
-4. Improvement, Extension or limitation
+4. Can customize error messages like add images instead of simple text error message 
 5. Improvement, Extension or limitation
