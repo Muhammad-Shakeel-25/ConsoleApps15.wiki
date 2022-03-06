@@ -62,6 +62,6 @@ The Application should:
 *The student should add five limitations or useful extensions that could be added to the application*
 1. There is only 4 unit of length to pick from
 2. No Graphic user interface
-3. A short hand way of writing out the units
+3. Can add short names of units like centimetre (cm) for Feet (ft)
 4. Can measure things other than length
 5. Application is offline so people can't access from internet.
