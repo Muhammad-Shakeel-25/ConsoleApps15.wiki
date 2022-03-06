@@ -57,8 +57,8 @@ The Application should:
 | 03 | Invalid number | choice = "miles" | Error Message |  | |
 ## Evaluation (10 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. There is only 4 unit of length to pick from
+2. No Graphic user interface
+3. A short hand way of writing out the units
+4. Added converters for things other than length
+5. Application is offline so people can't access from internet.
