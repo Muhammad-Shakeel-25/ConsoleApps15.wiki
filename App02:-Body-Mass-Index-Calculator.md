@@ -86,4 +86,4 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 2. Small icon can be added for user easiness 
 3. Exception handling can be added
 4. Can customize error messages like add images instead of simple text error message 
-5. Improvement, Extension or limitation
+5. can add login page into website so that user history can be saved in database against his account. Can store all BMI calculation as history in data base. 
