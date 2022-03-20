@@ -27,17 +27,15 @@ The first version of this application will allow a tutor to enter a single mark 
 ### UML: Use Case Diagram
 *to be inserted by the student*
 ### UML: Class Diagram 
-![Class Diagram](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App03/classDiagram.png)
+![Class Diagram](https://github.com/Muhammad-Shakeel-25/ConsoleApps15/blob/master/ConsoleAppProject/Images/34.PNG)
 
 ## Testing
 
 ### Console Screenshots
-![App03](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App03/consoleScreenshot1.png)
-![App03](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App03/consoleScreenshot2.png)
-![App03](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App03/consoleScreenshot3.png)
+![App03](https://github.com/Muhammad-Shakeel-25/ConsoleApps15/blob/master/ConsoleAppProject/Images/31.PNG)
+![App03](https://github.com/Muhammad-Shakeel-25/ConsoleApps15/blob/master/ConsoleAppProject/Images/32.PNG)
+![App03](https://github.com/Muhammad-Shakeel-25/ConsoleApps15/blob/master/ConsoleAppProject/Images/33.PNG)
 
-### Results of Unit Testing
-![Tests](https://github.com/sambaker149/ConsoleApps15/blob/master/ConsoleAppProject/App03/unitTests.png)
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
