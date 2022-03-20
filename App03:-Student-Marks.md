@@ -39,8 +39,8 @@ The first version of this application will allow a tutor to enter a single mark 
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Can upload c# and asp .net files on web server to make it online
+2. Small icon can be added for user easiness 
+3. Exception handling can be added
+4. Can customize error messages like add images instead of simple text error message 
+5. can add login page into website so that user history can be saved in database against his account. Can store all BMI calculation as history in data base. 
