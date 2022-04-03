@@ -26,7 +26,7 @@ The user can:-
 *to be inserted by the student*
 ### UML: Class Diagram (14 marks)
 *to be replaced by the student*
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
+![Class Diagram](https://github.com/Muhammad-Shakeel-25/ConsoleApps15/blob/master/ConsoleAppProject/Images/41cd.PNG)
 ## Testing (18 marks)
 *Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
 ### Console Screenshots
