@@ -8,7 +8,6 @@ This is a MonoGame implementation of the T-Rex Runner game that is hidden as an 
 ![App03](https://github.com/Muhammad-Shakeel-25/ConsoleApps15/blob/master/ConsoleAppProject/Images/51.PNG)
 ![App03](https://github.com/Muhammad-Shakeel-25/ConsoleApps15/blob/master/ConsoleAppProject/Images/52.PNG)
 ![App03](https://github.com/Muhammad-Shakeel-25/ConsoleApps15/blob/master/ConsoleAppProject/Images/53.PNG)
-![App03](https://github.com/Muhammad-Shakeel-25/ConsoleApps15/blob/master/ConsoleAppProject/Images/54.PNG)
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Can upload c# and asp .net files on web server to make it online
